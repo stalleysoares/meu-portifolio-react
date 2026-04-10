@@ -2,8 +2,8 @@ import imgProjeto from '../assets/projeto.png';
 
 const Projetos = () => {
   const data = [
-    { img: imgProjeto, titulo: 'Meu Portfólio', link: '#' },
-    { img: imgProjeto, titulo: 'Meu Portfólio React', link: '#' }
+    { img: imgProjeto, titulo: 'Meu Portfólio', link: 'https://github.com/stalleysoares/meu-portifolio' },
+    { img: imgProjeto, titulo: 'Meu Portfólio React', link: 'https://github.com/stalleysoares/meu-portifolio-react' }
   ];
 
   return (
